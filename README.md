@@ -48,7 +48,8 @@ Technische Erklärvideos, die wir mit Code und KI erstellen.
 | Teil | Modell |
 |---|---|
 | Grafikkarte | NVIDIA RTX 3060 |
-| [weitere Teile] | [Modell] |
+| CPU | Intel i7 11th |
+
 
 Die RTX 3060 hat für unsere Zwecke zu wenig Grafikspeicher, um ein vernünftiges KI-Modell zügig laufen zu lassen.
 
