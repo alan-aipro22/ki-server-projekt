@@ -29,6 +29,10 @@ Mit dem Server möchten wir unter anderem:
 ![Navi](bilder/navi-1.png)
 ![Navi](bilder/navi-2.png)
 
+### Lernstrasse Elektrotechnik
+
+Interaktive Lernstrasse zum Ohmschen Gesetz: [lernstrasse/](lernstrasse/index.html)
+
 ### Erklärvideos
 
 Technische Erklärvideos, die wir mit Code und KI erstellen.
