@@ -66,6 +66,5 @@ Wir holen alles selbst ab. Datenträger brauchen wir keine, sie können vorher e
 
 **Alan Fuenfschilling** und **Janick Tobler**
 E-Mail: alan.fuenfschilling@gmail.com
-Telefon: 077 255 20 40
 
 Vielen Dank an alle, die unser Projekt unterstützen!
