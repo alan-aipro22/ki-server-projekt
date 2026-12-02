@@ -4,7 +4,7 @@
 
 ## Wer wir sind
 
-Wir sind **Alan (22)** und **Yannik ([Alter])**, zwei Lernende Konstrukteure EFZ aus der Region Basel.
+Wir sind **Alan 17** und **Janick 18**, zwei Lernende Konstrukteure EFZ aus der Region Basel.
 Privat interessieren wir uns für Computertechnik und künstliche Intelligenz und setzen in unserer Freizeit eigene technische Projekte um.
 
 ## Das Projekt
