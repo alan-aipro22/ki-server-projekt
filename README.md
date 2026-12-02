@@ -1,6 +1,6 @@
 # Lokaler KI-Server – ein Projekt von zwei Lernenden
 
-![Alan und Yannik](bilder/team.jpg)
+![Alan und Janick](bilder/team.jpg)
 
 ## Wer wir sind
 
