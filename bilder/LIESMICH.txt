@@ -1,0 +1,4 @@
+Hier kommen die Bilder rein:
+- team.jpg    (Foto von euch zwei, am besten mit euren Programmen im Hintergrund)
+- navi-1.png, navi-2.png  (Screenshots aus Navi)
+Dateinamen genau so, dann erscheinen sie automatisch im README.
