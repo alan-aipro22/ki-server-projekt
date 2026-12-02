@@ -1,0 +1,149 @@
+{
+  "name": "bambu_studio_5_tipps",
+  "hook": {
+    "kopf": "5 Einstellungen",
+    "hero": "in Bambu Studio",
+    "bar": "die deine Drucke sofort retten"
+  },
+  "blocks": [
+    {
+      "nummer": 1,
+      "befehl": "naht",
+      "kopf": "schieb die Naht nach",
+      "hero": "hinten",
+      "rows": [
+        [
+          "Nahtposition",
+          "Hinten"
+        ],
+        [
+          "Innennähte versetzen",
+          "an"
+        ],
+        [
+          "Scarf-Naht",
+          "Kontur"
+        ],
+        [
+          "Winkel-Schwelle",
+          "155°"
+        ]
+      ],
+      "faz": "und die Schauseite ist",
+      "faz2": "sauber",
+      "karte": "Qualität"
+    },
+    {
+      "nummer": 2,
+      "befehl": "elefantenfuss",
+      "kopf": "erste Schicht quillt aus",
+      "hero": "0,25 mm",
+      "rows": [
+        [
+          "Elefantenfuss-Korrektur",
+          "0,25 mm"
+        ],
+        [
+          "vorher",
+          "0,15 mm"
+        ],
+        [
+          "Höhe Schicht 1",
+          "0,2 mm"
+        ],
+        [
+          "Bett-Temperatur",
+          "60 °C"
+        ]
+      ],
+      "faz": "und Teile passen",
+      "faz2": "auf Anhieb",
+      "karte": "Qualität"
+    },
+    {
+      "nummer": 3,
+      "befehl": "waende",
+      "kopf": "stell die Wandschleifen auf",
+      "hero": "drei",
+      "rows": [
+        [
+          "Wandschleifen",
+          "3"
+        ],
+        [
+          "Infill-Dichte",
+          "15 %"
+        ],
+        [
+          "Infill-Muster",
+          "Gyroid"
+        ],
+        [
+          "Obere Schichten",
+          "5"
+        ]
+      ],
+      "faz": "mehr Wand schlägt",
+      "faz2": "mehr Infill",
+      "karte": "Stärke"
+    },
+    {
+      "nummer": 4,
+      "befehl": "buegeln",
+      "kopf": "glätte die Oberseite mit",
+      "hero": "Ironing",
+      "rows": [
+        [
+          "Ironing-Typ",
+          "nur oben"
+        ],
+        [
+          "Ironing-Fluss",
+          "10 %"
+        ],
+        [
+          "Linienabstand",
+          "0,10 mm"
+        ],
+        [
+          "Ironing-Speed",
+          "30 mm/s"
+        ]
+      ],
+      "faz": "spiegelglatt ohne",
+      "faz2": "schleifen",
+      "karte": "Qualität"
+    },
+    {
+      "nummer": 5,
+      "befehl": "kalibrieren",
+      "kopf": "kalibrier einmal den",
+      "hero": "K-Faktor",
+      "rows": null,
+      "faz": "und das gilt für",
+      "faz2": "jede Rolle",
+      "bullets": [
+        "Ecken ohne Nase",
+        "saubere Wände",
+        "2 Minuten Arbeit"
+      ],
+      "phone": true,
+      "dur": 5.9,
+      "karte": "Kalibrierung"
+    }
+  ],
+  "cta_comment": {
+    "kopf": "Kommentier",
+    "wort": "BAMBU",
+    "faz": "und ich sag dir",
+    "faz2": "was noch fehlt"
+  },
+  "cta_follow": {
+    "handle": "3D-Druck Tipps",
+    "faz": "neue Tipps",
+    "tage": "Di · Do · So",
+    "zeit": "19:30",
+    "dur": 6.6
+  },
+  "audio": "../../audio/ElevenLabs_2026-08-19T07_47_18_Brian - Relatable Everyman_pvc_sp92_s44_sb46_se27_b_m2.mp3"
+}

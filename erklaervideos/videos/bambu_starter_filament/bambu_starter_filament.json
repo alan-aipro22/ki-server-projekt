@@ -1,0 +1,119 @@
+{
+  "name": "bambu_starter_filament",
+  "deko": "spule",
+  "hook": {
+    "kopf": "Bevor das Filament ankommt",
+    "hero": "kennst du am besten diese Basics",
+    "bar": "Teil 2 · das Filament",
+    "geraet": "spool",
+    "geraet_breite": 560,
+    "dur": 3.0
+  },
+  "scenes": [
+    {
+      "typ": "marke",
+      "kopf": "am einfachsten startest du mit",
+      "hero": "PLA",
+      "faz": "günstig und",
+      "faz2": "verzeiht viel",
+      "dur": 4.6
+    },
+    {
+      "typ": "block",
+      "kopf": "willst du später mehr Festigkeit",
+      "hero": "dann PETG",
+      "rows": null,
+      "bullets": [
+        "druckt heisser als PLA",
+        "hält mehr Hitze und Zug aus",
+        "zieht beim Druck öfter Fäden"
+      ],
+      "faz": "die passende Temperatur bringt",
+      "faz2": "das Profil mit",
+      "dur": 5.6,
+      "bullet_t0": 0.9,
+      "bullet_step": 0.7
+    },
+    {
+      "typ": "geraet",
+      "modell": "lite",
+      "breite": 430,
+      "kopf": "ins AMS passen am besten",
+      "hero": "runde 1kg-Spulen",
+      "t_um": 1.9,
+      "faz": "eckige oder grosse 3kg-Rollen",
+      "faz2": "eher nicht",
+      "dur": 4.4
+    },
+    {
+      "typ": "klickpfad",
+      "kopf": "die Filament-Einstellungen findest du",
+      "hero": "beim Projekt",
+      "schritte": [
+        { "typ": "filamente" },
+        {
+          "typ": "menue",
+          "eintraege": ["Bearbeiten", "Löschen", "Zusammenführen mit"],
+          "sel": 0
+        },
+        {
+          "typ": "reiter",
+          "titel": "Filamenteinstellungen",
+          "tabs": ["Filament", "Kühlung", "Überschreibungen der Einst…"],
+          "sel": 0,
+          "size": 32
+        }
+      ],
+      "dur": 5.0
+    },
+    {
+      "typ": "setting",
+      "kopf": "beim Generic PLA steht die Düse auf",
+      "hero": "220 Grad",
+      "karte": "Drucktemperatur",
+      "rows": [
+        ["Bambu Cool Plate SuperTack", "45 °C"],
+        ["Cool Plate/PLA Plate", "35 °C"],
+        ["Textured PEI Plate", "55 °C"],
+        ["Düse", "220 °C"]
+      ],
+      "highlight": 3,
+      "faz": "wechselst du das Filament, wechseln",
+      "faz2": "die Werte mit",
+      "dur": 5.2
+    },
+    {
+      "typ": "block",
+      "kopf": "wie du's trocken hältst",
+      "hero": "zeigt ein eigenes Video",
+      "rows": null,
+      "bullets": [
+        "Zeichen für feuchtes Filament",
+        "Richtwerte zum Trocknen",
+        "AMS 2 Pro trocknet selbst"
+      ],
+      "faz": "schau's dir an",
+      "faz2": "wenn's dich betrifft",
+      "dur": 4.8,
+      "bullet_t0": 0.9,
+      "bullet_step": 0.7
+    }
+  ],
+  "cta_follow": {
+    "handle": "3D-Druck Tipps",
+    "faz": "folg für deinen Start in der",
+    "tage": "3D-Druck Community",
+    "zeit": "Di · Do · So · 19:30",
+    "dur": 3.4
+  },
+  "sync": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1
+  ]
+}

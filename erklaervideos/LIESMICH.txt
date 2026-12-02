@@ -1,3 +1,0 @@
-Hier kommen die Erklärvideos rein.
-Achtung: GitHub erlaubt Dateien nur bis 100 MB (Warnung ab 50 MB).
-Grosse Videos besser auf YouTube (nicht gelistet) hochladen und im README verlinken.

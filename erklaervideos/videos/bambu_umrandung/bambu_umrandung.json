@@ -1,0 +1,162 @@
+{
+  "name": "bambu_umrandung",
+  "deko": "spule",
+  "audio": "../../audio/ElevenLabs_2026-08-20T09_20_50_Brian - Relatable Everyman_pvc_sp100_s45_sb46_se32_b_m2.mp3",
+  "hook": {
+    "kopf": "Ecken heben sich ab",
+    "hero": "das ist nicht das Bett",
+    "bar": "sondern eine Einstellung"
+  },
+  "scenes": [
+    {
+      "typ": "sim",
+      "mode": "warp",
+      "kopf": "beim Abkühlen schrumpft",
+      "hero": "der Kunststoff",
+      "faz": "und der Zug hebt",
+      "faz2": "die Ecken"
+    },
+    {
+      "typ": "sektion",
+      "nummer": 1,
+      "befehl": "rand"
+    },
+    {
+      "typ": "klickpfad",
+      "kopf": "geh auf Prozess und dann",
+      "hero": "Sonstige",
+      "schritte": [
+        {
+          "typ": "objekte"
+        },
+        {
+          "typ": "baum"
+        },
+        {
+          "typ": "reiter",
+          "tabs": [
+            "Häufig",
+            "Qualität",
+            "Stärke",
+            "Geschwindigkeit",
+            "Stützen",
+            "Sonstige"
+          ],
+          "sel": 5
+        }
+      ]
+    },
+    {
+      "typ": "setting",
+      "kopf": "stell den Randtyp auf",
+      "hero": "Automatisch",
+      "karte": "Druckbetthaftung",
+      "rows": [
+        [
+          "Randtyp",
+          "Automatisch"
+        ],
+        [
+          "Randbreite",
+          "5 mm"
+        ],
+        [
+          "Lücke zwischen Rand und Objekt",
+          "0.1 mm"
+        ]
+      ],
+      "highlight": 0,
+      "dropdown": {
+        "row": 0,
+        "options": [
+          "Automatisch",
+          "Nur aussen",
+          "Aussen + innen",
+          "Kein Rand"
+        ],
+        "sel": 0
+      },
+      "drop_t0": 2.6,
+      "faz": "Bambu rechnet die Breite",
+      "faz2": "selbst aus",
+      "dim": [
+        1
+      ]
+    },
+    {
+      "typ": "sim",
+      "mode": "umrandung",
+      "kopf": "die Fahne rundherum hält",
+      "hero": "die Ecke unten",
+      "faz": "mehr Fläche heisst",
+      "faz2": "mehr Halt"
+    },
+    {
+      "typ": "sektion",
+      "nummer": 2,
+      "befehl": "luecke"
+    },
+    {
+      "typ": "setting",
+      "kopf": "und dieser Wert entscheidet",
+      "hero": "übers Ablösen",
+      "karte": "Druckbetthaftung",
+      "rows": [
+        [
+          "Randtyp",
+          "Automatisch"
+        ],
+        [
+          "Randbreite",
+          "5 mm"
+        ],
+        [
+          "Lücke zwischen Rand und Objekt",
+          "0.1 mm"
+        ]
+      ],
+      "highlight": 2,
+      "faz": "bleibt bei null ein Spalt",
+      "faz2": "ist der Elefantenfuss schuld",
+      "dim": [
+        1
+      ]
+    }
+  ],
+  "cta_comment": {
+    "kopf": "Kommentier",
+    "wort": "ECKE",
+    "faz": "und ich sag dir",
+    "faz2": "woran es liegt"
+  },
+  "cta_follow": {
+    "handle": "3D-Druck Tipps",
+    "faz": "neue Tipps",
+    "tage": "Di · Do · So",
+    "zeit": "19:30"
+  },
+  "sync": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "durations": [
+    4.437,
+    7.103,
+    2.44,
+    7.489,
+    7.567,
+    7.508,
+    2.977,
+    8.989,
+    4.806,
+    3.302
+  ]
+}

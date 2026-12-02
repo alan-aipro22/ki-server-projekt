@@ -1,0 +1,158 @@
+{
+  "name": "bambu_rueckzug",
+  "audio": "../../audio/ElevenLabs_2026-08-20T05_41_59_Brian - Relatable Everyman_pvc_sp100_s45_sb46_se27_b_m2.mp3",
+  "hook": {
+    "kopf": "Fäden am Druck",
+    "hero": "liegen an einer Zahl",
+    "bar": "und die steht im Slicer"
+  },
+  "scenes": [
+    {
+      "typ": "sim",
+      "mode": "reisen",
+      "kopf": "die Düse springt und",
+      "hero": "tropft",
+      "faz": "so entsteht der Faden",
+      "faz2": "bei jedem Sprung"
+    },
+    {
+      "typ": "sektion",
+      "nummer": 1,
+      "befehl": "rueckzug"
+    },
+    {
+      "typ": "pfad",
+      "kopf": "du findest das unter",
+      "hero": "Rückzug",
+      "steps": [
+        "Drucker-Einstellungen",
+        "Extruder",
+        "Rückzug"
+      ]
+    },
+    {
+      "typ": "setting",
+      "kopf": "die eine Zahl heisst",
+      "hero": "Länge",
+      "karte": "Rückzug",
+      "rows": [
+        [
+          "Länge",
+          "0.8 mm"
+        ],
+        [
+          "Rückzugsgeschwindigkeit",
+          "30 mm/s"
+        ],
+        [
+          "Einzugsgeschwindigkeit",
+          "30 mm/s"
+        ],
+        [
+          "Schwellenwert Fahrstrecke",
+          "1 mm"
+        ]
+      ],
+      "highlight": 0,
+      "faz": "0.8 Millimeter ist der",
+      "faz2": "Startwert"
+    },
+    {
+      "typ": "sim",
+      "mode": "rueckzug",
+      "kopf": "jetzt zieht die Düse zurück",
+      "hero": "kein Faden",
+      "faz": "der Druck im Hotend",
+      "faz2": "ist weg"
+    },
+    {
+      "typ": "sektion",
+      "nummer": 2,
+      "befehl": "z-hop"
+    },
+    {
+      "typ": "setting",
+      "kopf": "und diese Liste stellst du auf",
+      "hero": "Automatisch",
+      "karte": "Rückzug",
+      "rows": [
+        [
+          "Z-Hop beim Rückzug",
+          "0.4 mm"
+        ],
+        [
+          "Z-Hop-Typ",
+          "Automatisch"
+        ],
+        [
+          "Z-Hop Untergrenze",
+          "0 mm"
+        ],
+        [
+          "Z-Hop Obergrenze",
+          "249 mm"
+        ]
+      ],
+      "highlight": 1,
+      "dropdown": {
+        "row": 1,
+        "options": [
+          "Normal",
+          "Schräg",
+          "Spirale",
+          "Automatisch"
+        ],
+        "sel": 3
+      },
+      "drop_t0": 2.6,
+      "faz": "der Drucker wählt dann",
+      "faz2": "selbst"
+    },
+    {
+      "typ": "sim",
+      "mode": "zhop",
+      "kopf": "die Düse hebt ab und",
+      "hero": "fährt drüber",
+      "faz": "kein Kratzen, kein",
+      "faz2": "Anstossen"
+    }
+  ],
+  "cta_comment": {
+    "kopf": "Kommentier",
+    "wort": "FADEN",
+    "faz": "und ich schick dir",
+    "faz2": "meine Werte"
+  },
+  "cta_follow": {
+    "handle": "3D-Druck Tipps",
+    "faz": "neue Tipps",
+    "tage": "Di · Do · So",
+    "zeit": "19:30"
+  },
+  "sync": [
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1
+  ],
+  "durations": [
+    4.38,
+    6.977,
+    3.098,
+    4.653,
+    9.219,
+    5.597,
+    2.805,
+    7.709,
+    6.224,
+    5.148,
+    3.419
+  ]
+}

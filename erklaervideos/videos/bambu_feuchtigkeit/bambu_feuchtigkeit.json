@@ -1,0 +1,106 @@
+{
+  "name": "bambu_feuchtigkeit",
+  "deko": "spule",
+  "audio": "../../audio/ElevenLabs_2026-08-21T11_35_50_Brian - Relatable Everyman_pvc_sp100_s45_sb46_se32_b_m2.mp3",
+  "hook": {
+    "kopf": "Drucke werden schlechter",
+    "hero": "obwohl du nichts geändert hast?",
+    "bar": "oft steckt's im Filament selbst",
+    "sim": "feucht",
+    "dur": 4.8
+  },
+  "scenes": [
+    {
+      "typ": "sim",
+      "mode": "feucht",
+      "kopf": "feuchtes Filament verdampft",
+      "hero": "in der Düse",
+      "faz": "das hört man als",
+      "faz2": "Knacken"
+    },
+    {
+      "typ": "sektion",
+      "nummer": 1,
+      "befehl": "erkennen"
+    },
+    {
+      "typ": "block",
+      "kopf": "drei Zeichen verraten es",
+      "hero": "sofort",
+      "rows": null,
+      "bullets": [
+        "Knacken beim Drucken",
+        "matte statt glänzende Wand",
+        "Filament bricht spröde ab"
+      ],
+      "faz": "ein einziges Zeichen reicht",
+      "faz2": "schon zum Test",
+      "dur": 6.2,
+      "bullet_t0": 1.3,
+      "bullet_step": 2.0
+    },
+    {
+      "typ": "sektion",
+      "nummer": 2,
+      "befehl": "trocknen"
+    },
+    {
+      "typ": "block",
+      "kopf": "typische Richtwerte zum",
+      "hero": "Trocknen",
+      "rows": null,
+      "bullets": [
+        "PLA ca. 50 °C, 4-6 Std",
+        "PETG ca. 60 °C, 4-6 Std",
+        "Nylon/PVA 70-80 °C, 8 Std+"
+      ],
+      "faz": "Herstellerangabe auf der Rolle",
+      "faz2": "geht immer vor",
+      "dur": 6.6,
+      "bullet_t0": 5.2,
+      "bullet_step": 3.5
+    },
+    {
+      "typ": "sim",
+      "mode": "trocken",
+      "kopf": "getrocknet läuft die Düse",
+      "hero": "wieder ruhig",
+      "faz": "glatte Wand und",
+      "faz2": "kein Knacken mehr"
+    }
+  ],
+  "cta_comment": {
+    "kopf": "Kommentier",
+    "wort": "TROCKEN",
+    "faz": "und ich sag dir",
+    "faz2": "welcher Trockner sich lohnt"
+  },
+  "cta_follow": {
+    "handle": "3D-Druck Tipps",
+    "faz": "neue Tipps",
+    "tage": "Di · Do · So",
+    "zeit": "19:30"
+  },
+  "sync": [
+    1,
+    3,
+    1,
+    2,
+    1,
+    4,
+    3,
+    1,
+    1
+  ],
+  "durations": [
+    4.707,
+    14.84,
+    2.237,
+    12.975,
+    2.581,
+    19.639,
+    8.008,
+    3.655,
+    3.496
+  ]
+}

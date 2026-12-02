@@ -1,0 +1,18 @@
+Fünf Dinge, die du vor jedem Druck checken solltest – jedes dauert fünf Sekunden. <break time="0.7s" />
+Eins: die Platte. <break time="0.7s" />
+Wähl im Slicer die Platte, die wirklich im Drucker liegt. <break time="0.7s" />
+Sonst stimmt die Betttemperatur nicht. <break time="0.7s" />
+Zwei: sauber. <break time="0.7s" />
+Fass die Druckfläche nicht an, sie muss fettfrei sein. <break time="0.7s" />
+Viele Haftungsprobleme kommen genau von Fingern. <break time="0.7s" />
+Drei: Filament. <break time="0.7s" />
+Check, ob im Slot das richtige Profil steht – PETG mit PLA-Profil druckt zu kalt. <break time="0.7s" />
+Vier: trocken. <break time="0.7s" />
+Knistert es an der Düse, ist dein Filament feucht. <break time="0.7s" />
+Erst trocknen, dann drucken. <break time="0.7s" />
+Fünf: erste Schicht. <break time="0.7s" />
+Bleib bei der ersten Schicht dran: gleichmässige Linien, keine Lücken, nichts löst sich. <break time="0.7s" />
+Läuft sie sauber, läuft meistens der ganze Druck. <break time="0.7s" />
+Kommentier CHECK. <break time="0.7s" />
+Und ich sag dir, was noch fehlt. <break time="0.7s" />
+Folg für neue Tipps – dienstags, donnerstags und sonntags um 19:30.

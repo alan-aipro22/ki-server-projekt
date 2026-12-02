@@ -1,0 +1,14 @@
+[Unit]
+Description=Telegram-Bot fuer die Video-Pipeline
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=<benutzer>
+WorkingDirectory=/home/<benutzer>/tiktok/bot
+ExecStart=/home/<benutzer>/tiktok/.venv/bin/python bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,117 @@
+{
+  "name": "bambu_starter_drucker_v2",
+  "deko": "zahnrad",
+  "audio": "../../audio/ElevenLabs_2026-08-26T11_44_27_Jay Wayne - Wise University Professor_pvc_sp104_s50_sb75_se47_b_m2.mp3",
+  "hook": {
+    "kopf": "Das brauchst du",
+    "hero": "wenn du mit 3D-Druck anfängst",
+    "bar": "Teil 1 · der Drucker",
+    "geraet": "a1",
+    "geraet_breite": 640,
+    "dur": 3.6
+  },
+  "scenes": [
+    {
+      "typ": "marke",
+      "kopf": "gute und günstige Drucker findet man",
+      "hero": "heute einfacher",
+      "faz": "wenn dir Komfort wichtig ist",
+      "faz2": "genau richtig",
+      "dur": 7.2
+    },
+    {
+      "typ": "geraet",
+      "modell": "a1",
+      "breite": 700,
+      "kopf": "als Einsteiger reicht dir schon der",
+      "hero": "A1 mini",
+      "t_um": 3.2,
+      "raum": {
+        "mm": 180,
+        "breite": 760,
+        "name": "Druckfläche · A1 mini"
+      },
+      "dur": 7.0
+    },
+    {
+      "typ": "schwenk",
+      "a": "p1s",
+      "b": "p2s",
+      "breite": 700,
+      "kopf": "für was Grösseres",
+      "hero": "P1S oder P2S",
+      "t_fahrt": 5.0,
+      "t_um": 8.9,
+      "raum": {
+        "mm": 256,
+        "vergleich": 180,
+        "breite": 760,
+        "name": "Druckfläche · P1S · P2S"
+      },
+      "dur": 9.4
+    },
+    {
+      "typ": "ams",
+      "kopf": "willst du mehrfarbig drucken",
+      "hero": "dann ein AMS",
+      "t_glow": 6.9,
+      "faz": "beide tragen",
+      "faz2": "4 Rollen",
+      "dur": 6.8
+    },
+    {
+      "typ": "geraet",
+      "modell": "pro_heiss",
+      "breite": 860,
+      "kopf": "der AMS 2 Pro ist geschlossen und",
+      "hero": "beheizt",
+      "faz": "dein Filament bleibt",
+      "faz2": "trocken",
+      "dur": 5.2
+    },
+    {
+      "typ": "kamera",
+      "kopf": "und praktisch",
+      "hero": "Kamera ist drin",
+      "faz": "du siehst deinen Druck",
+      "faz2": "auch von unterwegs",
+      "dur": 4.8
+    },
+    {
+      "typ": "teaser",
+      "kopf": "morgen kümmern wir uns",
+      "hero": "ums Filament",
+      "bar": "Teil 2 der Starter-Reihe",
+      "dur": 3.4
+    }
+  ],
+  "cta_follow": {
+    "handle": "3D-Druck Tipps",
+    "faz": "folg für deinen Start in der",
+    "tage": "3D-Druck Community",
+    "zeit": "Di · Do · So · 19:30",
+    "dur": 4.4
+  },
+  "sync": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "durations": [
+    4.174,
+    8.559,
+    9.666,
+    13.403,
+    9.746,
+    6.847,
+    5.902,
+    2.948,
+    4.569
+  ]
+}

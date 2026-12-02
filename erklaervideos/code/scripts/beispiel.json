@@ -1,0 +1,75 @@
+{
+  "name": "5_slicer_einstellungen",
+  "hook": {
+    "kopf": "5 EINSTELLUNGEN",
+    "hero": "die keiner ändert",
+    "bar": "jede dauert 10 Sekunden"
+  },
+  "blocks": [
+    {
+      "nummer": 1,
+      "befehl": "temperatur",
+      "kopf": "senk deine Düse um",
+      "hero": "5 Grad",
+      "rows": [["Drucktemperatur", "205 °C"], ["vorher", "210 °C"],
+               ["Retraction", "an"], ["Retraction-Weg", "5 mm"]],
+      "faz": "und die Fäden sind",
+      "faz2": "weg"
+    },
+    {
+      "nummer": 2,
+      "befehl": "erste schicht",
+      "kopf": "fahr Schicht eins mit",
+      "hero": "20 mm/s",
+      "rows": [["Geschwindigkeit Schicht 1", "20 mm/s"],
+               ["Schichtdicke Schicht 1", "0,25 mm"],
+               ["Betttemperatur", "60 °C"], ["Z-Offset", "0,00 mm"]],
+      "faz": "dann hält alles am",
+      "faz2": "Bett"
+    },
+    {
+      "nummer": 3,
+      "befehl": "retraction",
+      "kopf": "zieh das Filament zurück",
+      "hero": "5 mm",
+      "rows": null,
+      "faz": "sauber bei jedem",
+      "faz2": "Sprung",
+      "pills": [["keine Fäden", "check"], ["keine Klumpen", "check"]]
+    },
+    {
+      "nummer": 4,
+      "befehl": "kühlung",
+      "kopf": "Lüfter erst ab Schicht",
+      "hero": "drei",
+      "rows": [["Lüfter Startschicht", "3"], ["Lüftergeschwindigkeit", "100 %"],
+               ["Lüfter Schicht 1", "aus"], ["Mindestzeit pro Schicht", "6 s"]],
+      "faz": "und die Basis",
+      "faz2": "reisst nicht"
+    },
+    {
+      "nummer": 5,
+      "befehl": "flow",
+      "kopf": "dreh den Flow auf",
+      "hero": "98 %",
+      "rows": null,
+      "faz": "Masse stimmen auf",
+      "faz2": "0,1 mm",
+      "bullets": ["jede Wand exakt", "keine Nasen", "keine Lücken"],
+      "phone": true,
+      "dur": 5.9
+    }
+  ],
+  "cta_comment": {
+    "kopf": "Kommentier",
+    "wort": "FIX",
+    "faz": "und ich schreib dir",
+    "faz2": "woran es liegt"
+  },
+  "cta_follow": {
+    "handle": "3D-Druck Tipps",
+    "faz": "neue Tipps",
+    "tage": "Di · Do · So",
+    "zeit": "19:30"
+  }
+}

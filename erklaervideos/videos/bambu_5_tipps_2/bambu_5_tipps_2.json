@@ -1,0 +1,157 @@
+{
+  "name": "bambu_5_tipps_2",
+  "deko": "zahnrad",
+  "audio": "../../audio/ElevenLabs_2026-08-25T08_57_19_Jay Wayne - Wise University Professor_pvc_sp104_s50_sb75_se47_b_m2.mp3",
+  "hook": {
+    "kopf": "5 Slicer-Einstellungen",
+    "hero": "die 9 von 10 falsch lassen",
+    "bar": "jede dauert 10 Sekunden"
+  },
+  "blocks": [
+    {
+      "nummer": 1,
+      "befehl": "schichthoehe",
+      "kopf": "stell die Schichthöhe auf",
+      "hero": "0,12 mm",
+      "rows": [
+        [
+          "Schichthöhe",
+          "0.12 mm"
+        ],
+        [
+          "Höhe der ersten Schicht",
+          "0.2 mm"
+        ]
+      ],
+      "faz": "glattere Oberfläche für",
+      "faz2": "kaum mehr Zeit",
+      "karte": "Qualität"
+    },
+    {
+      "nummer": 2,
+      "befehl": "fuellung",
+      "kopf": "die Füllung reicht mit",
+      "hero": "15 Prozent",
+      "rows": [
+        [
+          "Fülldichte",
+          "15 %"
+        ],
+        [
+          "Füllmuster",
+          "Gyroid"
+        ]
+      ],
+      "faz": "Gyroid gibt genug",
+      "faz2": "Stabilität",
+      "karte": "Stärke"
+    },
+    {
+      "nummer": 3,
+      "befehl": "stuetzen",
+      "kopf": "aktivier Stützen ab",
+      "hero": "25 Grad",
+      "rows": [
+        [
+          "Stützstrukturen aktivieren",
+          "an"
+        ],
+        [
+          "Typ",
+          "Baum (auto)"
+        ],
+        [
+          "Schwellenwinkel",
+          "25°"
+        ]
+      ],
+      "faz": "Baum automatisch spart",
+      "faz2": "am meisten Material",
+      "karte": "Stützen"
+    },
+    {
+      "nummer": 4,
+      "befehl": "erste schicht",
+      "kopf": "fahr Schicht eins mit",
+      "hero": "30 mm/s",
+      "rows": [
+        [
+          "Erste Schicht",
+          "30 mm/s"
+        ],
+        [
+          "vorher",
+          "50 mm/s"
+        ],
+        [
+          "Füllung der ersten Schicht",
+          "60 mm/s"
+        ]
+      ],
+      "faz": "dann hält alles",
+      "faz2": "bombenfest",
+      "karte": "Geschwindigkeit"
+    },
+    {
+      "nummer": 5,
+      "befehl": "wandtempo",
+      "kopf": "Außenwand langsamer als",
+      "hero": "die innere Wand",
+      "rows": [
+        [
+          "Außenwand",
+          "60 mm/s"
+        ],
+        [
+          "Innere Wand",
+          "150 mm/s"
+        ]
+      ],
+      "faz": "glatte Sichtseite ohne",
+      "faz2": "Zeitverlust",
+      "karte": "Geschwindigkeit"
+    }
+  ],
+  "cta_comment": {
+    "kopf": "Kommentier",
+    "wort": "SLICER",
+    "faz": "und ich sag dir",
+    "faz2": "was noch fehlt"
+  },
+  "cta_follow": {
+    "handle": "3D-Druck Tipps",
+    "faz": "neue Tipps",
+    "tage": "Di · Do · So",
+    "zeit": "19:30"
+  },
+  "sync": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "durations": [
+    4.159,
+    3.478,
+    6.697,
+    2.771,
+    5.126,
+    2.892,
+    6.869,
+    3.708,
+    5.605,
+    3.15,
+    7.475,
+    4.981,
+    3.155
+  ]
+}
